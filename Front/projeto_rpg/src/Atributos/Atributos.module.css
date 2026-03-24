@@ -1,0 +1,147 @@
+.atributosContainer {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  background-color: #444444;
+}
+
+.ladoEsquerdo {
+  flex: 1;
+  height: 100%;
+  background-color: #8c8c8c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.imagemDestaque {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.ladoDireito {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.titulo {
+  color: white;
+  font-family: sans-serif;
+  margin-bottom: 20px;
+  font-weight: normal;
+}
+
+.formularioCard {
+  background-color: #8c8c8c;
+  padding: 30px;
+  border-radius: 20px;
+  width: 80%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.pontosHeader {
+  text-align: center;
+  color: white;
+  font-family: sans-serif;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+
+.zerado {
+  color: #ff4c4c;
+  font-weight: bold;
+}
+
+.listaAtributos {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.linhaAtributo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #666;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+.labelAtributo {
+  color: white;
+  font-family: sans-serif;
+  font-size: 18px;
+  font-weight: bold;
+  width: 50px;
+}
+
+.controles {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.valorAtributo {
+  color: white;
+  font-family: sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  width: 30px;
+  text-align: center;
+}
+
+.btnAjuste {
+  width: 35px;
+  height: 35px;
+  border-radius: 5px;
+  border: none;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #4bc0c0;
+  color: white;
+  transition: background-color 0.2s;
+}
+
+.btnAjuste:disabled {
+  background-color: #444;
+  color: #888;
+  cursor: not-allowed;
+}
+
+.navegacao {
+  margin-top: 30px;
+  display: flex;
+  gap: 20px;
+}
+
+.btnVoltar, .btnAvancar {
+  padding: 10px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: sans-serif;
+  font-weight: bold;
+}
+
+.btnVoltar {
+  background-color: #666;
+  color: white;
+}
+
+.btnAvancar {
+  background-color: #4bc0c0;
+  color: white;
+}

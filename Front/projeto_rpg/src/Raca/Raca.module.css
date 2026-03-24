@@ -1,0 +1,83 @@
+/* Raca.module.css */
+.racaContainer {
+  width: 100vw;
+  height: 100vh;
+  background-color: #000;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.racaTitulo {
+  background-color: #8c8c8c;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 24px;
+  font-family: sans-serif;
+  z-index: 10;
+}
+
+.racaGrid {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+.racaCard {
+  flex: 1;
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.racaCard:hover .racaImagem {
+  transform: scale(1.05);
+}
+
+.racaImagem {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.racaInfoHover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  opacity: 0; 
+  transition: opacity 0.4s ease;
+}
+
+.racaCard:hover .racaInfoHover {
+  opacity: 1;
+}
+
+.racaInfoHover h3 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.bonus {
+  font-size: 18px;
+  font-weight: bold;
+  color: #4CAF50;
+  margin-bottom: 15px;
+}
+
+.historia {
+  font-size: 16px;
+  line-height: 1.5;
+}

@@ -1,0 +1,53 @@
+.menu-principal {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  background-color: #2b2b2b;
+  color: white;
+  font-family: sans-serif;
+  gap: 20px;
+}
+
+.menu-principal h1 {
+  font-size: 50px;
+  margin-bottom: 0;
+}
+
+.menu-principal h2 {
+  font-size: 24px;
+  font-weight: normal;
+  color: #aaaaaa;
+  margin-bottom: 40px;
+}
+
+.botoes-menu {
+  display: flex;
+  gap: 30px;
+}
+
+.btn-menu {
+  padding: 20px 40px;
+  font-size: 20px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s, opacity 0.2s;
+  color: white;
+}
+
+.btn-menu:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.btn-menu.iniciar {
+  background-color: #4bc0c0; /* Aquele ciano legal */
+}
+
+.btn-menu.listar {
+  background-color: #8c8c8c; /* Cinza */
+}
